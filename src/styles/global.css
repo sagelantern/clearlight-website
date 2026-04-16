@@ -1,0 +1,213 @@
+/* ============================================
+   Clearlight — Global Styles
+   Complex components & animations that don't
+   map cleanly to Tailwind utilities
+   ============================================ */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---- Base ---- */
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* ---- Typography ---- */
+
+.display-xl {
+  font-family: 'Fraunces', ui-serif, Georgia, serif;
+  font-size: clamp(36px, 5vw, 52px);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+}
+
+.display-lg {
+  font-family: 'Fraunces', ui-serif, Georgia, serif;
+  font-size: clamp(28px, 4vw, 40px);
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+  font-weight: 600;
+}
+
+.italic-reflective {
+  font-family: 'Fraunces', ui-serif, Georgia, serif;
+  font-style: italic;
+}
+
+/* ---- Nav ---- */
+
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  padding: 16px 0;
+  transition: background 280ms cubic-bezier(0.4, 0, 0.2, 1),
+              box-shadow 280ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.nav.scrolled {
+  background: rgba(250, 248, 243, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 1px 0 #D9D1C2;
+}
+
+/* ---- Hero Glow ---- */
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -20%;
+  right: -10%;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #E8D9B5 0%, transparent 70%);
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+/* ---- Waitlist Form ---- */
+
+.waitlist-form input[type="email"] {
+  flex: 1;
+  padding: 12px 16px;
+  border: 1.5px solid #D9D1C2;
+  border-radius: 10px;
+  background: white;
+  font-family: inherit;
+  font-size: 16px;
+  color: #211E18;
+  transition: border-color 180ms cubic-bezier(0.4, 0, 0.2, 1);
+  min-width: 0;
+}
+
+.waitlist-form input[type="email"]::placeholder {
+  color: #9A8F7A;
+}
+
+.waitlist-form input[type="email"]:focus {
+  outline: none;
+  border-color: #1E4A3A;
+  box-shadow: 0 0 0 3px rgba(30, 74, 58, 0.1);
+}
+
+/* ---- Btn Primary ---- */
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 32px;
+  background: #1E4A3A;
+  color: #FAF8F3;
+  border: none;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 180ms cubic-bezier(0.4, 0, 0.2, 1),
+              transform 80ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-primary:hover {
+  background: #4A4338;
+}
+
+.btn-primary:active {
+  transform: scale(0.98);
+}
+
+/* ---- Waitlist Success ---- */
+
+.waitlist-success {
+  display: none;
+  padding: 16px;
+  background: rgba(42, 168, 118, 0.08);
+  border: 1px solid rgba(42, 168, 118, 0.2);
+  border-radius: 10px;
+  color: #1E4A3A;
+  font-weight: 500;
+  max-width: 460px;
+}
+
+.waitlist-success.show {
+  display: block;
+}
+
+/* ---- Diff Card ---- */
+
+.diff-card {
+  padding: 32px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  transition: background 280ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.diff-card:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* ---- Proof Separator ---- */
+
+.proof-separator {
+  width: 48px;
+  height: 2px;
+  background: #D9D1C2;
+  margin: 32px auto;
+  border: none;
+}
+
+/* ---- Animations ---- */
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 520ms cubic-bezier(0.16, 1, 0.3, 1),
+              transform 520ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fade-in {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* ---- Responsive ---- */
+
+@media (max-width: 768px) {
+  .waitlist-form {
+    flex-direction: column;
+  }
+
+  .waitlist-form input[type="email"],
+  .btn-primary {
+    width: 100%;
+  }
+}

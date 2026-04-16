@@ -1,0 +1,135 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Clearlight — See what you're really reaching for">
+  <!-- Nav -->
+  <nav class="nav" id="nav">
+    <div class="max-w-[1120px] mx-auto px-lg flex items-center justify-between">
+      <a href="#" class="font-display text-[20px] font-bold text-primary tracking-tight no-underline">Clearlight</a>
+      <a href="#waitlist" class="inline-flex items-center px-lg py-xs bg-primary text-stone-50 rounded-pill text-sm font-semibold no-underline hover:bg-stone-700 transition-colors">Join waitlist</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero min-h-screen flex items-center pt-[80px] pb-3xl relative overflow-hidden" id="hero">
+    <div class="max-w-[1120px] mx-auto px-lg">
+      <div class="relative z-10 max-w-[680px]">
+        <span class="hero-kicker inline-block text-[13px] font-semibold tracking-[0.06em] uppercase text-secondary mb-lg fade-in">Chrome + macOS</span>
+        <h1 class="display-xl text-primary mb-lg fade-in">See what you're really reaching for.</h1>
+        <p class="text-[clamp(17px,2vw,20px)] leading-[1.5] text-stone-700 mb-2xl max-w-[560px] fade-in">A calm, AI-powered pause before autopilot. Clearlight asks one question when you reach for a gated app — so you can choose with awareness, not habit.</p>
+        <form class="waitlist-form flex gap-sm max-w-[460px] fade-in" id="hero-form" action="#" method="POST">
+          <input type="email" name="email" placeholder="you@email.com" required autocomplete="email" aria-label="Email address" />
+          <button type="submit" class="btn-primary">Join waitlist</button>
+        </form>
+        <p class="waitlist-note mt-sm text-[13px] text-stone-500 fade-in">Private beta. No spam. Unsubscribe anytime.</p>
+        <div class="waitlist-success" id="hero-success">You're on the list. We'll be in touch.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem -->
+  <section class="bg-stone-100 py-3xl" id="problem">
+    <div class="max-w-[1120px] mx-auto px-lg">
+      <div class="max-w-[640px] mx-auto text-center fade-in">
+        <h2 class="display-lg text-primary mb-xl">Your practice ends where your screen begins.</h2>
+        <p class="text-[18px] leading-[1.65] text-stone-700">You sit every morning. You've done retreats. You notice your breath a dozen times a day. And then, at 10pm, you catch yourself 45 minutes deep in Reddit with no memory of opening it.</p>
+        <p class="text-[18px] leading-[1.65] text-stone-700 mt-lg">The awareness you've trained doesn't follow you to your screen. Not because you lack discipline — but because there's no moment of contact. No gap between impulse and action. Your thumb moves faster than your attention.</p>
+        <span class="italic-reflective block mt-xl text-[20px] text-primary">Clearlight creates that gap.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="bg-stone-50 py-3xl" id="how">
+    <div class="max-w-[1120px] mx-auto px-lg">
+      <div class="text-center mb-3xl fade-in">
+        <h2 class="display-lg text-primary mb-sm">Three breaths. That's all it takes.</h2>
+        <p class="text-stone-500 text-[18px]">Clearlight inserts a moment of awareness exactly where you need it.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-xl">
+        <div class="text-center py-2xl px-lg fade-in">
+          <div class="inline-flex items-center justify-center w-[48px] h-[48px] rounded-full bg-glow text-primary font-display text-[20px] font-bold mb-lg">1</div>
+          <h3 class="text-primary font-semibold text-[20px] mb-sm">Set your awareness window</h3>
+          <p class="text-stone-700 text-[15px] leading-[1.6]">Choose the hours when you want the gate — evenings, mornings, or all day. You decide when autopilot is most likely.</p>
+        </div>
+        <div class="text-center py-2xl px-lg fade-in">
+          <div class="inline-flex items-center justify-center w-[48px] h-[48px] rounded-full bg-glow text-primary font-display text-[20px] font-bold mb-lg">2</div>
+          <h3 class="text-primary font-semibold text-[20px] mb-sm">Reach for a gated app</h3>
+          <p class="text-stone-700 text-[15px] leading-[1.6]">Open Reddit, Twitter, YouTube, or any app you've chosen. Clearlight gently asks: what are you reaching for right now?</p>
+        </div>
+        <div class="text-center py-2xl px-lg fade-in">
+          <div class="inline-flex items-center justify-center w-[48px] h-[48px] rounded-full bg-glow text-primary font-display text-[20px] font-bold mb-lg">3</div>
+          <h3 class="text-primary font-semibold text-[20px] mb-sm">Name it and choose</h3>
+          <p class="text-stone-700 text-[15px] leading-[1.6]">See clearly. If it's a craving, celebrate the recognition and close. If you genuinely need the app, continue with intention.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Differentiators -->
+  <section class="bg-primary text-stone-50 py-3xl" id="why">
+    <div class="max-w-[1120px] mx-auto px-lg">
+      <div class="text-center mb-3xl fade-in">
+        <h2 class="display-lg text-glow">Not a blocker. A mirror.</h2>
+        <p class="text-[rgba(232,217,181,0.7)] text-[18px] mt-sm">You always have the choice. Clearlight just makes sure you're the one making it.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+        <div class="diff-card fade-in">
+          <h3 class="text-glow font-semibold text-[18px] mb-xs">Choice, not restriction</h3>
+          <p class="text-[rgba(250,248,243,0.75)] text-[15px] leading-[1.6]">No timers. No lockouts. No guilt. Clearlight shows you the impulse — what you do with that clarity is yours.</p>
+        </div>
+        <div class="diff-card fade-in">
+          <h3 class="text-glow font-semibold text-[18px] mb-xs">AI-powered conversation</h3>
+          <p class="text-[rgba(250,248,243,0.75)] text-[15px] leading-[1.6]">Not a static popup. A warm, context-aware question that meets you where you are. It learns what resonates with your practice.</p>
+        </div>
+        <div class="diff-card fade-in">
+          <h3 class="text-glow font-semibold text-[18px] mb-xs">Built for practitioners</h3>
+          <p class="text-[rgba(250,248,243,0.75)] text-[15px] leading-[1.6]">This isn't a productivity hack. It's a practice tool for people who already know what awareness is — and want more of it in their digital life.</p>
+        </div>
+        <div class="diff-card fade-in">
+          <h3 class="text-glow font-semibold text-[18px] mb-xs">Chrome + macOS</h3>
+          <p class="text-[rgba(250,248,243,0.75)] text-[15px] leading-[1.6]">Works across your browser and desktop. One practice layer, everywhere you reach. No phone required.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Proof -->
+  <section class="bg-stone-50 py-3xl text-center" id="about">
+    <div class="max-w-[1120px] mx-auto px-lg">
+      <div class="max-w-[560px] mx-auto fade-in">
+        <span class="inline-block py-xs px-md bg-glow rounded-pill text-[13px] font-semibold text-primary tracking-[0.02em] mb-xl">Private Beta</span>
+        <h2 class="display-lg text-primary mb-lg">Built by a meditator, for meditators.</h2>
+        <p class="text-stone-700 text-[17px] leading-[1.6]">Clearlight was created by a YC alum and 10-year Vipassana practitioner who kept catching himself in the same loop: sit in the morning, scroll at night.</p>
+        <p class="text-stone-700 text-[17px] leading-[1.6] mt-md">No one had built the tool he actually needed — not a blocker or a timer, but a genuine moment of practice at the point of impulse.</p>
+        <hr class="proof-separator" />
+        <p class="font-display italic text-[20px] leading-[1.4] text-primary">"The practice is seeing clearly. Clearlight brings that to the one place we forget to look."</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="bg-stone-100 py-3xl text-center" id="waitlist">
+    <div class="max-w-[1120px] mx-auto px-lg">
+      <div class="max-w-[520px] mx-auto fade-in">
+        <h2 class="display-lg text-primary mb-md">Join the practice.</h2>
+        <p class="text-[18px] leading-[1.5] text-stone-700 mb-xl">Early access is limited. Sign up to be among the first to try Clearlight when we open the next cohort.</p>
+        <form class="waitlist-form flex gap-sm max-w-[460px] mx-auto justify-center" id="footer-form" action="#" method="POST">
+          <input type="email" name="email" placeholder="you@email.com" required autocomplete="email" aria-label="Email address" />
+          <button type="submit" class="btn-primary">Join waitlist</button>
+        </form>
+        <p class="waitlist-note mt-sm text-[13px] text-stone-500 text-center">No spam. Just a note when it's your turn.</p>
+        <div class="waitlist-success" id="footer-success">You're on the list. We'll be in touch.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-2xl border-t border-stone-300 text-center">
+    <div class="max-w-[1120px] mx-auto px-lg">
+      <div class="font-display text-[18px] font-bold text-primary mb-xs">Clearlight</div>
+      <p class="text-[13px] text-stone-500">A mindfulness layer for your screen.</p>
+    </div>
+  </footer>
+</BaseLayout>
