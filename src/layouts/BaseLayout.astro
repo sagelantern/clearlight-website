@@ -6,7 +6,7 @@ interface Props {
 
 const {
   title,
-  description = 'Clearlight is a mindfulness layer for your screen. A calm, AI-powered pause before autopilot — for Chrome and macOS.',
+  description = 'Clearlight is a skill trainer for conscious screen use. A calm pause before autopilot across Chrome, macOS, and iOS.',
 } = Astro.props;
 
 import '../styles/global.css';
@@ -22,13 +22,13 @@ import '../styles/global.css';
 
     <!-- Open Graph -->
     <meta property="og:title" content={title} />
-    <meta property="og:description" content="A calm, AI-powered pause before autopilot screen use. For Chrome and macOS." />
+    <meta property="og:description" content="A calm pause before autopilot that trains noticing and conscious choice. For Chrome, macOS, and iOS." />
     <meta property="og:type" content="website" />
     <meta property="og:image" content="/og-image.png" />
     <meta property="og:url" content="https://clearlight.app" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
-    <meta name="twitter:description" content="A calm, AI-powered pause before autopilot screen use. For Chrome and macOS." />
+    <meta name="twitter:description" content="A calm pause before autopilot that trains noticing and conscious choice. For Chrome, macOS, and iOS." />
 
     <!-- Favicon -->
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='40' fill='%231E4A3A'/><circle cx='50' cy='50' r='20' fill='%23E8D9B5'/></svg>" />
